@@ -1,38 +1,21 @@
 {
-  "updated_at": "2026-12-04 09:13:24",
+  "updated_at": "2026-12-04 09:21:06",
   "usd_krw_rate": 1420.0,
   "battery": "84% (⚡ NOT_CHARGING)",
-  "total_annual_krw": 125755,
+  "total_annual_krw": 122855,
   "total_annual_usd": 57.56,
-  "avg_monthly_krw": 10479,
+  "avg_monthly_krw": 10237,
   "watchdog": {
     "status": "HEALTHY",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "checked_at": "2026-12-04 09:11:40"
+    "checked_at": "2026-12-04 09:19:57"
   },
   "fun_metrics": {
-    "chicken_annual": 5.5,
+    "chicken_annual": 5.3,
     "coffee_monthly": 2
   },
-  "item_count": 8,
+  "item_count": 7,
   "items": [
-    {
-      "symbol": "018260",
-      "name": "삼성에스디에스",
-      "country": "KR",
-      "currency": "KRW",
-      "total_qty": 1.0,
-      "account_desc": "토스 1주",
-      "freq_label": "결산배당 (4월)",
-      "pay_months": [
-        4
-      ],
-      "annual_pay": 2900,
-      "annual_pay_krw": 2900,
-      "single_pay": 2900,
-      "yield_pct": 1.95,
-      "desc": "삼성그룹 IT 서비스·클라우드 안정 배당주"
-    },
     {
       "symbol": "005930",
       "name": "삼성전자",
@@ -253,20 +236,10 @@
     },
     {
       "month": 4,
-      "krw_total": 27805,
+      "krw_total": 24905,
       "usd_total": 4.09,
-      "krw_converted_total": 33612,
+      "krw_converted_total": 30712,
       "stocks": [
-        {
-          "symbol": "018260",
-          "name": "삼성에스디에스",
-          "country": "KR",
-          "currency": "KRW",
-          "pay": 2900,
-          "pay_krw": 2900,
-          "pay_str": "2,900원",
-          "qty": 1.0
-        },
         {
           "symbol": "005930",
           "name": "삼성전자",
