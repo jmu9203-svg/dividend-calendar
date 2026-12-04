@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-04 11:09:18",
+  "updated_at": "2026-12-04 11:17:01",
   "usd_krw_rate": 1420.0,
-  "battery": "81% (🔋 DISCHARGING)",
+  "battery": "80% (🔋 DISCHARGING)",
   "total_annual_krw": 137295,
   "total_annual_usd": 57.56,
   "avg_monthly_krw": 11441,
   "watchdog": {
     "status": "HEALTHY",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "checked_at": "2026-12-04 11:08:20"
+    "checked_at": "2026-12-04 11:15:37"
   },
   "fun_metrics": {
     "chicken_annual": 6.0,
