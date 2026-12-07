@@ -1,38 +1,21 @@
 {
-  "updated_at": "2026-12-06 10:43:39",
+  "updated_at": "2026-12-07 23:52:01",
   "usd_krw_rate": 1420.0,
   "battery": "85% (⚡ NOT_CHARGING)",
-  "total_annual_krw": 115635,
+  "total_annual_krw": 92835,
   "total_annual_usd": 57.56,
-  "avg_monthly_krw": 9636,
+  "avg_monthly_krw": 7736,
   "watchdog": {
     "status": "HEALTHY",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "checked_at": "2026-12-06 10:41:21"
+    "checked_at": "2026-12-07 23:50:48"
   },
   "fun_metrics": {
-    "chicken_annual": 5.0,
-    "coffee_monthly": 2
+    "chicken_annual": 4.0,
+    "coffee_monthly": 1
   },
-  "item_count": 6,
+  "item_count": 4,
   "items": [
-    {
-      "symbol": "041510",
-      "name": "에스엠",
-      "country": "KR",
-      "currency": "KRW",
-      "total_qty": 7.0,
-      "account_desc": "토스 7주",
-      "freq_label": "결산배당 (4월)",
-      "pay_months": [
-        4
-      ],
-      "annual_pay": 8400,
-      "annual_pay_krw": 8400,
-      "single_pay": 8400,
-      "yield_pct": 1.22,
-      "desc": "K-POP 글로벌 IP 대표 엔터테인먼트 배당주"
-    },
     {
       "symbol": "086280",
       "name": "현대글로비스",
@@ -49,26 +32,6 @@
       "single_pay": 11100,
       "yield_pct": 2.95,
       "desc": "현대차그룹 글로벌 물류·해운 고배당 우량주"
-    },
-    {
-      "symbol": "360750",
-      "name": "TIGER 미국S&P500",
-      "country": "KR",
-      "currency": "KRW",
-      "total_qty": 60.0,
-      "account_desc": "토스 60주",
-      "freq_label": "분기배당 (1, 4, 7, 10월)",
-      "pay_months": [
-        1,
-        4,
-        7,
-        10
-      ],
-      "annual_pay": 14400,
-      "annual_pay_krw": 14400,
-      "single_pay": 3600,
-      "yield_pct": 1.1,
-      "desc": "미국 S&P 500 대표 지수 추종 분기 분배금 ETF"
     },
     {
       "symbol": "KO",
@@ -142,20 +105,10 @@
   "monthly_calendar": [
     {
       "month": 1,
-      "krw_total": 3600,
+      "krw_total": 0,
       "usd_total": 2.15,
-      "krw_converted_total": 6653,
+      "krw_converted_total": 3053,
       "stocks": [
-        {
-          "symbol": "360750",
-          "name": "TIGER 미국S&P500",
-          "country": "KR",
-          "currency": "KRW",
-          "pay": 3600,
-          "pay_krw": 3600,
-          "pay_str": "3,600원",
-          "qty": 60.0
-        },
         {
           "symbol": "SGOV",
           "name": "iShares 0-3 Month Treasury Bond ETF",
@@ -216,20 +169,10 @@
     },
     {
       "month": 4,
-      "krw_total": 23100,
+      "krw_total": 11100,
       "usd_total": 4.09,
-      "krw_converted_total": 28907,
+      "krw_converted_total": 16907,
       "stocks": [
-        {
-          "symbol": "041510",
-          "name": "에스엠",
-          "country": "KR",
-          "currency": "KRW",
-          "pay": 8400,
-          "pay_krw": 8400,
-          "pay_str": "8,400원",
-          "qty": 7.0
-        },
         {
           "symbol": "086280",
           "name": "현대글로비스",
@@ -239,16 +182,6 @@
           "pay_krw": 11100,
           "pay_str": "11,100원",
           "qty": 3.0
-        },
-        {
-          "symbol": "360750",
-          "name": "TIGER 미국S&P500",
-          "country": "KR",
-          "currency": "KRW",
-          "pay": 3600,
-          "pay_krw": 3600,
-          "pay_str": "3,600원",
-          "qty": 60.0
         },
         {
           "symbol": "KO",
@@ -320,20 +253,10 @@
     },
     {
       "month": 7,
-      "krw_total": 3600,
+      "krw_total": 0,
       "usd_total": 4.09,
-      "krw_converted_total": 9407,
+      "krw_converted_total": 5807,
       "stocks": [
-        {
-          "symbol": "360750",
-          "name": "TIGER 미국S&P500",
-          "country": "KR",
-          "currency": "KRW",
-          "pay": 3600,
-          "pay_krw": 3600,
-          "pay_str": "3,600원",
-          "qty": 60.0
-        },
         {
           "symbol": "KO",
           "name": "코카콜라 (Coca-Cola)",
@@ -404,20 +327,10 @@
     },
     {
       "month": 10,
-      "krw_total": 3600,
+      "krw_total": 0,
       "usd_total": 4.09,
-      "krw_converted_total": 9407,
+      "krw_converted_total": 5807,
       "stocks": [
-        {
-          "symbol": "360750",
-          "name": "TIGER 미국S&P500",
-          "country": "KR",
-          "currency": "KRW",
-          "pay": 3600,
-          "pay_krw": 3600,
-          "pay_str": "3,600원",
-          "qty": 60.0
-        },
         {
           "symbol": "KO",
           "name": "코카콜라 (Coca-Cola)",
@@ -528,15 +441,6 @@
     {
       "month": 1,
       "month_label": "1월 지급 예정",
-      "symbol": "360750",
-      "name": "TIGER 미국S&P500",
-      "country": "KR",
-      "pay_str": "3,600원",
-      "qty": 60.0
-    },
-    {
-      "month": 1,
-      "month_label": "1월 지급 예정",
       "symbol": "SGOV",
       "name": "iShares 0-3 Month Treasury Bond ETF",
       "country": "US",
@@ -551,6 +455,15 @@
       "country": "US",
       "pay_str": "$2.15 (약 3,053원)",
       "qty": 5.0
+    },
+    {
+      "month": 3,
+      "month_label": "3월 지급 예정",
+      "symbol": "SCHD",
+      "name": "Schwab U.S. Dividend Equity ETF",
+      "country": "US",
+      "pay_str": "$6.00 (약 8,520원)",
+      "qty": 8.0
     }
   ]
 }
