@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-08 11:31:27",
+  "updated_at": "2026-12-08 11:37:29",
   "usd_krw_rate": 1420.0,
-  "battery": "83% (🔋 DISCHARGING)",
-  "total_annual_krw": 92835,
+  "battery": "82% (🔋 DISCHARGING)",
+  "total_annual_krw": 96535,
   "total_annual_usd": 57.56,
-  "avg_monthly_krw": 7736,
+  "avg_monthly_krw": 8044,
   "watchdog": {
     "status": "HEALTHY",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "checked_at": "2026-12-08 11:30:20"
+    "checked_at": "2026-12-08 11:36:11"
   },
   "fun_metrics": {
-    "chicken_annual": 4.0,
+    "chicken_annual": 4.2,
     "coffee_monthly": 1
   },
   "item_count": 4,
@@ -21,15 +21,15 @@
       "name": "현대글로비스",
       "country": "KR",
       "currency": "KRW",
-      "total_qty": 3.0,
-      "account_desc": "토스 3주",
+      "total_qty": 4.0,
+      "account_desc": "토스 4주",
       "freq_label": "결산배당 (4월)",
       "pay_months": [
         4
       ],
-      "annual_pay": 11100,
-      "annual_pay_krw": 11100,
-      "single_pay": 11100,
+      "annual_pay": 14800,
+      "annual_pay_krw": 14800,
+      "single_pay": 14800,
       "yield_pct": 2.95,
       "desc": "현대차그룹 글로벌 물류·해운 고배당 우량주"
     },
@@ -169,19 +169,19 @@
     },
     {
       "month": 4,
-      "krw_total": 11100,
+      "krw_total": 14800,
       "usd_total": 4.09,
-      "krw_converted_total": 16907,
+      "krw_converted_total": 20607,
       "stocks": [
         {
           "symbol": "086280",
           "name": "현대글로비스",
           "country": "KR",
           "currency": "KRW",
-          "pay": 11100,
-          "pay_krw": 11100,
-          "pay_str": "11,100원",
-          "qty": 3.0
+          "pay": 14800,
+          "pay_krw": 14800,
+          "pay_str": "14,800원",
+          "qty": 4.0
         },
         {
           "symbol": "KO",
