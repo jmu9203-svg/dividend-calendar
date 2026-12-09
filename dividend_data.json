@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-10 03:56:02",
+  "updated_at": "2026-12-10 04:03:12",
   "usd_krw_rate": 1420.0,
   "battery": "85% (⚡ NOT_CHARGING)",
-  "total_annual_krw": 97255,
-  "total_annual_usd": 57.56,
-  "avg_monthly_krw": 8104,
+  "total_annual_krw": 86236,
+  "total_annual_usd": 49.8,
+  "avg_monthly_krw": 7186,
   "watchdog": {
     "status": "HEALTHY",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "checked_at": "2026-12-10 03:55:07"
+    "checked_at": "2026-12-10 04:02:34"
   },
   "fun_metrics": {
-    "chicken_annual": 4.2,
+    "chicken_annual": 3.7,
     "coffee_monthly": 1
   },
-  "item_count": 5,
+  "item_count": 4,
   "items": [
     {
       "symbol": "086280",
@@ -32,26 +32,6 @@
       "single_pay": 14800,
       "yield_pct": 2.95,
       "desc": "현대차그룹 글로벌 물류·해운 고배당 우량주"
-    },
-    {
-      "symbol": "KO",
-      "name": "코카콜라 (Coca-Cola)",
-      "country": "US",
-      "currency": "USD",
-      "total_qty": 4.0,
-      "account_desc": "토스 4주",
-      "freq_label": "분기배당 (4, 7, 10, 12월)",
-      "pay_months": [
-        4,
-        7,
-        10,
-        12
-      ],
-      "annual_pay": 7.76,
-      "annual_pay_krw": 11019,
-      "single_pay": 1.94,
-      "yield_pct": 3.12,
-      "desc": "62년 연속 배당 인상 배당킹 (워런 버핏의 평생 보유주)"
     },
     {
       "symbol": "SCHD",
@@ -200,8 +180,8 @@
     {
       "month": 4,
       "krw_total": 14980,
-      "usd_total": 4.09,
-      "krw_converted_total": 20787,
+      "usd_total": 2.15,
+      "krw_converted_total": 18033,
       "stocks": [
         {
           "symbol": "086280",
@@ -211,16 +191,6 @@
           "pay": 14800,
           "pay_krw": 14800,
           "pay_str": "14,800원",
-          "qty": 4.0
-        },
-        {
-          "symbol": "KO",
-          "name": "코카콜라 (Coca-Cola)",
-          "country": "US",
-          "currency": "USD",
-          "pay": 1.94,
-          "pay_krw": 2754,
-          "pay_str": "$1.94 (약 2,754원)",
           "qty": 4.0
         },
         {
@@ -294,19 +264,9 @@
     {
       "month": 7,
       "krw_total": 180,
-      "usd_total": 4.09,
-      "krw_converted_total": 5987,
+      "usd_total": 2.15,
+      "krw_converted_total": 3233,
       "stocks": [
-        {
-          "symbol": "KO",
-          "name": "코카콜라 (Coca-Cola)",
-          "country": "US",
-          "currency": "USD",
-          "pay": 1.94,
-          "pay_krw": 2754,
-          "pay_str": "$1.94 (약 2,754원)",
-          "qty": 4.0
-        },
         {
           "symbol": "SGOV",
           "name": "iShares 0-3 Month Treasury Bond ETF",
@@ -378,19 +338,9 @@
     {
       "month": 10,
       "krw_total": 180,
-      "usd_total": 4.09,
-      "krw_converted_total": 5987,
+      "usd_total": 2.15,
+      "krw_converted_total": 3233,
       "stocks": [
-        {
-          "symbol": "KO",
-          "name": "코카콜라 (Coca-Cola)",
-          "country": "US",
-          "currency": "USD",
-          "pay": 1.94,
-          "pay_krw": 2754,
-          "pay_str": "$1.94 (약 2,754원)",
-          "qty": 4.0
-        },
         {
           "symbol": "SGOV",
           "name": "iShares 0-3 Month Treasury Bond ETF",
@@ -434,19 +384,9 @@
     {
       "month": 12,
       "krw_total": 0,
-      "usd_total": 10.09,
-      "krw_converted_total": 14327,
+      "usd_total": 8.15,
+      "krw_converted_total": 11573,
       "stocks": [
-        {
-          "symbol": "KO",
-          "name": "코카콜라 (Coca-Cola)",
-          "country": "US",
-          "currency": "USD",
-          "pay": 1.94,
-          "pay_krw": 2754,
-          "pay_str": "$1.94 (약 2,754원)",
-          "qty": 4.0
-        },
         {
           "symbol": "SCHD",
           "name": "Schwab U.S. Dividend Equity ETF",
@@ -471,15 +411,6 @@
     }
   ],
   "upcoming_payments": [
-    {
-      "month": 12,
-      "month_label": "이번 달(12월)",
-      "symbol": "KO",
-      "name": "코카콜라 (Coca-Cola)",
-      "country": "US",
-      "pay_str": "$1.94 (약 2,754원)",
-      "qty": 4.0
-    },
     {
       "month": 12,
       "month_label": "이번 달(12월)",
@@ -524,6 +455,15 @@
       "country": "US",
       "pay_str": "$2.15 (약 3,053원)",
       "qty": 5.0
+    },
+    {
+      "month": 3,
+      "month_label": "3월 지급 예정",
+      "symbol": "SCHD",
+      "name": "Schwab U.S. Dividend Equity ETF",
+      "country": "US",
+      "pay_str": "$6.00 (약 8,520원)",
+      "qty": 8.0
     }
   ]
 }
