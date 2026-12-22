@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-22 14:08:30",
+  "updated_at": "2026-12-22 14:15:31",
   "usd_krw_rate": 1420.0,
-  "battery": "76% (🔋 DISCHARGING)",
-  "total_annual_krw": 115116,
+  "battery": "75% (🔋 DISCHARGING)",
+  "total_annual_krw": 122336,
   "total_annual_usd": 49.8,
-  "avg_monthly_krw": 9593,
+  "avg_monthly_krw": 10194,
   "watchdog": {
     "status": "HEALTHY",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "checked_at": "2026-12-22 14:07:33"
+    "checked_at": "2026-12-22 14:14:50"
   },
   "fun_metrics": {
-    "chicken_annual": 5.0,
+    "chicken_annual": 5.3,
     "coffee_monthly": 2
   },
   "item_count": 5,
@@ -38,8 +38,8 @@
       "name": "삼성전자",
       "country": "KR",
       "currency": "KRW",
-      "total_qty": 20.0,
-      "account_desc": "토스 20주",
+      "total_qty": 25.0,
+      "account_desc": "토스 25주",
       "freq_label": "분기배당 (4, 5, 8, 11월)",
       "pay_months": [
         4,
@@ -47,9 +47,9 @@
         8,
         11
       ],
-      "annual_pay": 28880,
-      "annual_pay_krw": 28880,
-      "single_pay": 7220,
+      "annual_pay": 36100,
+      "annual_pay_krw": 36100,
+      "single_pay": 9025,
       "yield_pct": 2.5,
       "desc": "대한민국 1위 대장주 & 든든한 분기배당주"
     },
@@ -199,9 +199,9 @@
     },
     {
       "month": 4,
-      "krw_total": 22200,
+      "krw_total": 24005,
       "usd_total": 2.15,
-      "krw_converted_total": 25253,
+      "krw_converted_total": 27058,
       "stocks": [
         {
           "symbol": "086280",
@@ -218,10 +218,10 @@
           "name": "삼성전자",
           "country": "KR",
           "currency": "KRW",
-          "pay": 7220,
-          "pay_krw": 7220,
-          "pay_str": "7,220원",
-          "qty": 20.0
+          "pay": 9025,
+          "pay_krw": 9025,
+          "pay_str": "9,025원",
+          "qty": 25.0
         },
         {
           "symbol": "SGOV",
@@ -247,19 +247,19 @@
     },
     {
       "month": 5,
-      "krw_total": 7220,
+      "krw_total": 9025,
       "usd_total": 2.15,
-      "krw_converted_total": 10273,
+      "krw_converted_total": 12078,
       "stocks": [
         {
           "symbol": "005930",
           "name": "삼성전자",
           "country": "KR",
           "currency": "KRW",
-          "pay": 7220,
-          "pay_krw": 7220,
-          "pay_str": "7,220원",
-          "qty": 20.0
+          "pay": 9025,
+          "pay_krw": 9025,
+          "pay_str": "9,025원",
+          "qty": 25.0
         },
         {
           "symbol": "SGOV",
@@ -331,19 +331,19 @@
     },
     {
       "month": 8,
-      "krw_total": 7220,
+      "krw_total": 9025,
       "usd_total": 2.15,
-      "krw_converted_total": 10273,
+      "krw_converted_total": 12078,
       "stocks": [
         {
           "symbol": "005930",
           "name": "삼성전자",
           "country": "KR",
           "currency": "KRW",
-          "pay": 7220,
-          "pay_krw": 7220,
-          "pay_str": "7,220원",
-          "qty": 20.0
+          "pay": 9025,
+          "pay_krw": 9025,
+          "pay_str": "9,025원",
+          "qty": 25.0
         },
         {
           "symbol": "SGOV",
@@ -415,19 +415,19 @@
     },
     {
       "month": 11,
-      "krw_total": 7220,
+      "krw_total": 9025,
       "usd_total": 2.15,
-      "krw_converted_total": 10273,
+      "krw_converted_total": 12078,
       "stocks": [
         {
           "symbol": "005930",
           "name": "삼성전자",
           "country": "KR",
           "currency": "KRW",
-          "pay": 7220,
-          "pay_krw": 7220,
-          "pay_str": "7,220원",
-          "qty": 20.0
+          "pay": 9025,
+          "pay_krw": 9025,
+          "pay_str": "9,025원",
+          "qty": 25.0
         },
         {
           "symbol": "SGOV",
