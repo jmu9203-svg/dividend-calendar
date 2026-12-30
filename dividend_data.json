@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30 09:58:49",
+  "updated_at": "2026-12-30 10:06:54",
   "usd_krw_rate": 1420.0,
   "battery": "85% (⚡ NOT_CHARGING)",
-  "total_annual_krw": 119336,
+  "total_annual_krw": 124056,
   "total_annual_usd": 49.8,
-  "avg_monthly_krw": 9944,
+  "avg_monthly_krw": 10338,
   "watchdog": {
     "status": "HEALTHY",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "checked_at": "2026-12-30 09:57:45"
+    "checked_at": "2026-12-30 10:05:27"
   },
   "fun_metrics": {
-    "chicken_annual": 5.2,
+    "chicken_annual": 5.4,
     "coffee_monthly": 2
   },
   "item_count": 5,
@@ -21,15 +21,15 @@
       "name": "메리츠금융지주",
       "country": "KR",
       "currency": "KRW",
-      "total_qty": 5.0,
-      "account_desc": "토스 5주",
+      "total_qty": 7.0,
+      "account_desc": "토스 7주",
       "freq_label": "결산배당 (4월)",
       "pay_months": [
         4
       ],
-      "annual_pay": 11800,
-      "annual_pay_krw": 11800,
-      "single_pay": 11800,
+      "annual_pay": 16520,
+      "annual_pay_krw": 16520,
+      "single_pay": 16520,
       "yield_pct": 1.95,
       "desc": "국내 최고 주주환원율(50%↑) 밸류업 대장주"
     },
@@ -199,19 +199,19 @@
     },
     {
       "month": 4,
-      "krw_total": 21005,
+      "krw_total": 25725,
       "usd_total": 2.15,
-      "krw_converted_total": 24058,
+      "krw_converted_total": 28778,
       "stocks": [
         {
           "symbol": "138040",
           "name": "메리츠금융지주",
           "country": "KR",
           "currency": "KRW",
-          "pay": 11800,
-          "pay_krw": 11800,
-          "pay_str": "11,800원",
-          "qty": 5.0
+          "pay": 16520,
+          "pay_krw": 16520,
+          "pay_str": "16,520원",
+          "qty": 7.0
         },
         {
           "symbol": "005930",
