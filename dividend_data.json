@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 23:59:13",
+  "updated_at": "2027-01-01 00:06:08",
   "usd_krw_rate": 1420.0,
   "battery": "82% (🔋 DISCHARGING)",
   "total_annual_krw": 126944,
@@ -8,7 +8,7 @@
   "watchdog": {
     "status": "HEALTHY",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "checked_at": "2026-12-31 23:58:14"
+    "checked_at": "2027-01-01 00:05:32"
   },
   "fun_metrics": {
     "chicken_annual": 5.5,
@@ -472,17 +472,8 @@
   ],
   "upcoming_payments": [
     {
-      "month": 12,
-      "month_label": "이번 달(12월)",
-      "symbol": "SCHD",
-      "name": "Schwab U.S. Dividend Equity ETF",
-      "country": "US",
-      "pay_str": "$6.00 (약 8,520원)",
-      "qty": 8.0
-    },
-    {
-      "month": 12,
-      "month_label": "이번 달(12월)",
+      "month": 1,
+      "month_label": "이번 달(1월)",
       "symbol": "SGOV",
       "name": "iShares 0-3 Month Treasury Bond ETF",
       "country": "US",
@@ -491,16 +482,7 @@
     },
     {
       "month": 1,
-      "month_label": "1월 지급 예정",
-      "symbol": "SGOV",
-      "name": "iShares 0-3 Month Treasury Bond ETF",
-      "country": "US",
-      "pay_str": "$2.15 (약 3,053원)",
-      "qty": 5.0
-    },
-    {
-      "month": 1,
-      "month_label": "1월 지급 예정",
+      "month_label": "이번 달(1월)",
       "symbol": "360750",
       "name": "TIGER 미국S&P500",
       "country": "KR",
@@ -524,6 +506,24 @@
       "country": "US",
       "pay_str": "$6.00 (약 8,520원)",
       "qty": 8.0
+    },
+    {
+      "month": 3,
+      "month_label": "3월 지급 예정",
+      "symbol": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "country": "US",
+      "pay_str": "$2.15 (약 3,053원)",
+      "qty": 5.0
+    },
+    {
+      "month": 4,
+      "month_label": "4월 지급 예정",
+      "symbol": "138040",
+      "name": "메리츠금융지주",
+      "country": "KR",
+      "pay_str": "16,520원",
+      "qty": 7.0
     }
   ]
 }
